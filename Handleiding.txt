@@ -1,0 +1,94 @@
+Local Send | Handleiding
+Maker: Ouija Recover
+
+## Snel starten op Android
+Open Map delen en tik op Map kiezen. Stel eventueel op Server en instellingen een PIN en poort in. Ga terug naar Map delen, tik op Start server en daarna op Deellink maken. De zenderpagina opent in je browser. Met de terugknop van Android keer je terug naar de app. Help staat rechtsboven en werkt ook met de server uit.
+
+## Een map delen vanaf je pc
+1. Verbind de pc en het ontvangende apparaat met hetzelfde netwerk, bijvoorbeeld dezelfde wifi of mobiele hotspot.
+
+2. Open Map delen → Kies een map en deel. Kies de map in het Windows-venster. Controleer het volledige pad onder ‘Je gaat deze map delen’. Met Andere map kiezen wijzig je het pad.
+
+3. Kies bij Geldig voor Minuten of Dagen. De maximale looptijd is 7 dagen. Vul eventueel een toegangscode in.
+
+4. Klik op Delen. De server start zo nodig automatisch. Klik op Link kopiëren en stuur de link naar de ontvanger, of laat de QR-code scannen. Geef een eventuele toegangscode apart door.
+
+Een map opnieuw delen? Kies haar onder Onlangs gedeelde mappen. De lijst onthoudt maximaal tien mappen. Pas wanneer je op Delen klikt, ontstaat een nieuwe link.
+
+## Een bestand of selectie delen
+Open Server en instellingen. Klik zo nodig op Start server en daarna op Deellink maken. De zenderpagina opent in de browser op deze pc.
+
+Klik op Deellink naast één bestand of map. Voor meerdere bestanden vink je de namen aan en klik je op Selectie delen. Met Map kiezen op deze pc kun je ook buiten de gedeelde hoofdmap kiezen.
+
+Geef de link eventueel een naam en boodschap. Stel de geldigheid en eventueel een toegangscode in. Klik op Maak deellink en kopieer de link of toon de QR-code. Alleen de zender kan deze links maken en beheren.
+
+## Delen vanaf een Android-telefoon
+Open de Local Send-app op je telefoon en kies bij Map kiezen de map die je wilt gebruiken. Via Bestandstoegang instellen kun je Android toestemming geven wanneer de gekozen map dat vereist.
+
+Controleer de poort en eventuele PIN. Tik op Start server en vervolgens op Deellink maken. Kies in de zenderpagina een bestand of map, stel de geldigheid in en maak de link. Stuur de link naar de ontvanger of toon de QR-code.
+
+De Android-app toont een melding zolang de server actief is. Gebruik Stop server wanneer de overdracht klaar is.
+
+## Een link ontvangen en foto’s bekijken
+Open de ontvangen deellink in een browser of scan de QR-code met de camera van je telefoon. Je hebt als ontvanger geen app nodig. Vul de toegangscode in als daarom wordt gevraagd.
+
+Een los bestand kun je downloaden. In een gedeelde map kun je bestanden afzonderlijk ophalen, Alles downloaden als ZIP kiezen of enkele bestanden aanvinken en Selectie downloaden gebruiken.
+
+Klik op een fotominiatuur om deze groot te bekijken. Veeg naar links of rechts, gebruik de pijltjestoetsen of klik op Vorige foto en Volgende foto. Met Sluiten of Escape ga je terug.
+
+## Actieve deellinks beheren
+Ga op de zendende pc naar Server en instellingen → Deellink maken → Actieve deellinks. Zoek de link aan de hand van de naam, het pad en de vervaltijd.
+
+Met Kopiëren, QR-code tonen of Delen geef je dezelfde link opnieuw door. Kies bij Geldig vanaf nu een aantal minuten of dagen en klik op Vervaltijd opslaan om de looptijd te wijzigen.
+
+Bij een gedeelde selectie kun je via Selectie aanpassen bestanden toevoegen of verwijderen. Klik op Selectie opslaan. De URL blijft gelijk.
+
+Met Link intrekken stopt de toegang via die link. Reeds gedownloade bestanden blijven op het apparaat van de ontvanger. Na een herstart blijven actieve links bruikbaar als je dezelfde hoofdmap, poort en hetzelfde netwerkadres gebruikt.
+
+## Server starten, toegang en PIN
+Kies bij Server en instellingen vóór het starten de gedeelde hoofdmap en de poort (standaard 8000). Met een server-PIN beveilig je de algemene bestandsbrowser. Met Alleen lezen kunnen bezoekers bekijken en downloaden.
+
+Klik op Start server. Met Open bestanden bekijk je de algemene bestandsbrowser op deze pc. Kopieer webbrowseradres geeft het netwerkadres van die browser. Geef voor één bestand of album de specifieke deellink door.
+
+De toegangscode van een deellink geldt alleen voor die link. Een ontvanger heeft daarvoor geen server-PIN nodig. Zonder server-PIN wordt algemene toegang vanaf andere apparaten beperkt wanneer er actieve deellinks zijn.
+
+Laat de server aan en houd de pc wakker zolang iemand bestanden ophaalt. Stop server beëindigt de bereikbaarheid en kan overdrachten onderbreken. Stop eerst als je de hoofdmap, poort of toegangsinstellingen wilt wijzigen.
+
+## Bestanden en mappen uploaden
+Open de algemene bestandsbrowser met schrijftoegang en ga naar de gewenste doelmap. Kies Bestanden uploaden of Map uploaden. Je kunt bestanden of mappen ook naar het uploadvak slepen. Een screenshot of gekopieerd bestand plak je met Ctrl+V.
+
+Bij een mapupload blijft de mappenstructuur behouden. Sleep de map naar het uploadvak als je ook lege submappen wilt meesturen en je browser dit ondersteunt.
+
+Bestaat een naam al? Kies Overslaan, Beide bewaren of Vervangen. Je kunt dezelfde keuze voor de volgende conflicten gebruiken. Na afloop toont het overzicht welke items zijn opgeslagen, overgeslagen of mislukt.
+
+## Vergelijken, annuleren en hervatten
+Vink Alleen nieuwe of gewijzigde bestanden uploaden aan vóór je de bestanden kiest. Open Gewijzigd in het overzicht, vink de gewenste bestanden aan en klik op Upload starten.
+
+Met Upload annuleren stop je de wachtrij. Voltooide bestanden blijven staan. Gebruik na een fout Alleen mislukte items opnieuw proberen.
+
+Na een verbindingsonderbreking kunnen bestanden vanaf 1 MiB verdergaan vanaf het ontvangen deel. Probeer opnieuw of selecteer hetzelfde bestand in dezelfde browser en doelmap. Laat de server draaien. Een gedeeltelijke upload kan tot 24 uur na de laatste activiteit worden hervat. Losse downloads via een deellink ondersteunen hervatten als de browser dit aanbiedt.
+
+## Opslagruimte en gedeeltelijke uploads
+Stel vóór het starten onder Server en instellingen het Maximum per bestand en Schijfruimte vrijhouden in. De waarden zijn in MiB. Een maximum van 0 betekent geen limiet per bestand. De afzender krijgt vóór de upload te zien als de selectie niet past.
+
+Klik bij een draaiende server op Gedeeltelijke uploads. Je ziet het bestand, de ontvangen hoeveelheid, de tijdelijke opslag en de laatste activiteit.
+
+Selecteer een regel en kies Verwijder gedeeltelijke upload om de tijdelijke ruimte vrij te maken. Na bevestiging moet die upload opnieuw beginnen.
+
+## Bestandsbrowser en prullenbak
+Gebruik Zoek om bestanden of mappen te vinden. Wissel tussen lijst en raster of zet de geopende map bij je favorieten. Favorieten blijven bewaard in dezelfde browser. Vink bestanden aan om ze samen als ZIP te downloaden.
+
+Met schrijftoegang kun je een map maken, bestanden hernoemen, kleine ondersteunde tekstbestanden bewerken en items verwijderen. Het gedeelde klembord wisselt tekst uit via Stuur en Kopieer. Scherm wakker houden werkt wanneer de browser die functie toestaat.
+
+Na verwijderen kun je Ongedaan maken kiezen. Open later de Prullenbak om een item terug te zetten. Is de oorspronkelijke naam bezet, maak die eerst vrij. Definitief verwijderen en Prullenbak legen maken ruimte vrij na bevestiging.
+
+## Problemen oplossen
+Ik zie alleen Local Send.exe. Ga naar Map delen, klik op Kies een map en deel en kies je eigen map. Controleer het volledige pad vóór je op Delen klikt.
+
+De poort is bezet. Kies Overschakelen. Een compatibele, inactieve Local Send-server kan de poort vrijgeven. Bij lopende verzoeken, gedeeltelijke uploads of een onbekende status gebruikt de nieuwe versie een vrije poort. Gebruik daarna de link uit het nieuwe venster.
+
+De ontvanger krijgt geen verbinding. Controleer of de server draait en of beide apparaten op hetzelfde lokale netwerk zitten. Gebruik de volledige deellink of QR-code. Het adres 127.0.0.1 verwijst op elk apparaat naar dat apparaat zelf.
+
+De link is verlopen of ingetrokken. Maak als zender een nieuwe link. Verschijnt er een vraag om een code? Gebruik de toegangscode die bij deze deellink hoort.
+
+Een knop ontbreekt. Controleer het versienummer in de titelbalk en op de zenderpagina. Open Deellink maken vanuit de app op het zendende apparaat. Voor uploads heb je de algemene bestandsbrowser met schrijftoegang nodig.
